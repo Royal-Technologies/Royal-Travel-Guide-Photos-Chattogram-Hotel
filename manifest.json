@@ -1386,6 +1386,28 @@
   "height": "900"
  },
  {
+  "entry_id": "h004134",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "pebble-stone-resort-restaurant-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-1200.webp",
+  "path_thumb": "hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pebble_Stone_Resort_%26_Restaurant%2C_Inani_%28092011%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Pebble_Stone_Resort_%26_Restaurant%2C_Inani_%28092011%29.jpg",
+  "alt_bn": "পেবল স্টোন রিসোর্ট ও রেস্তোরাঁ",
+  "width": 1200,
+  "height": 900
+ },
+ {
   "entry_id": "h002344",
   "wp_id": "2098",
   "type": "hotels",
