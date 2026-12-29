@@ -550,6 +550,28 @@
   "height": "900"
  },
  {
+  "entry_id": "h004103",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "courtyard-marriott-hotel-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
+  "path_thumb": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Courtyardmarriott.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Farhanrakeen332",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Courtyardmarriott.jpg",
+  "alt_bn": "",
+  "width": 734,
+  "height": 1200
+ },
+ {
   "entry_id": "h001840",
   "wp_id": "1559",
   "type": "hotels",
@@ -1232,6 +1254,50 @@
   "height": "900"
  },
  {
+  "entry_id": "h004133",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "mermaid-beach-house-collection-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
+  "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Mermaid_Beach_House_Collection_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2801%29.jpg",
+  "alt_bn": "",
+  "width": 1200,
+  "height": 679
+ },
+ {
+  "entry_id": "h004133",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "mermaid-beach-house-collection-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
+  "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mermaid_Beach_House_Collection_%2802%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2802%29.jpg",
+  "alt_bn": "",
+  "width": 1200,
+  "height": 679
+ },
+ {
   "entry_id": "h001745",
   "wp_id": "990",
   "type": "hotels",
@@ -1810,7 +1876,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/01-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/01-600.webp",
@@ -1822,8 +1888,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_01.JPG",
   "alt_bn": "",
-  "width": 1024,
-  "height": 768
+  "width": "1024",
+  "height": "768"
  },
  {
   "entry_id": "h004139",
@@ -1832,7 +1898,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/02-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/02-600.webp",
@@ -1844,8 +1910,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_03.jpg",
   "alt_bn": "",
-  "width": 816,
-  "height": 612
+  "width": "816",
+  "height": "612"
  },
  {
   "entry_id": "h004139",
@@ -1854,7 +1920,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/03-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/03-600.webp",
@@ -1866,8 +1932,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_04.JPG",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "h004139",
@@ -1876,7 +1942,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/04-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/04-600.webp",
@@ -1888,8 +1954,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati010.JPG",
   "alt_bn": "",
-  "width": 1024,
-  "height": 711
+  "width": "1024",
+  "height": "711"
  },
  {
   "entry_id": "h004139",
@@ -1898,7 +1964,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/05-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/05-600.webp",
@@ -1910,8 +1976,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati03.JPG",
   "alt_bn": "",
-  "width": 1024,
-  "height": 768
+  "width": "1024",
+  "height": "768"
  },
  {
   "entry_id": "h004139",
@@ -1920,7 +1986,7 @@
   "slug": "aronnak-holiday-cottage-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/06-1200.webp",
   "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/06-600.webp",
@@ -1932,8 +1998,8 @@
   "credit": "Fahad Faisal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati06.jpg",
   "alt_bn": "",
-  "width": 1024,
-  "height": 625
+  "width": "1024",
+  "height": "625"
  },
  {
   "entry_id": "h002255",
