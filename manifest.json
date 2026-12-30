@@ -556,7 +556,7 @@
   "slug": "courtyard-marriott-hotel-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
   "path_thumb": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
@@ -568,8 +568,8 @@
   "credit": "Farhanrakeen332",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Courtyardmarriott.jpg",
   "alt_bn": "",
-  "width": 734,
-  "height": 1200
+  "width": "734",
+  "height": "1200"
  },
  {
   "entry_id": "h001840",
@@ -724,6 +724,28 @@
   "alt_bn": "",
   "width": "1200",
   "height": "798"
+ },
+ {
+  "entry_id": "h004104",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "hotel-saintmartin-ltd-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+  "path_thumb": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hotel_Saintmartin_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Saintmartin_%2801%29.jpg",
+  "alt_bn": "",
+  "width": 1200,
+  "height": 798
  },
  {
   "entry_id": "h001838",
@@ -1260,7 +1282,7 @@
   "slug": "mermaid-beach-house-collection-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
   "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
@@ -1272,8 +1294,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2801%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 679
+  "width": "1200",
+  "height": "679"
  },
  {
   "entry_id": "h004133",
@@ -1282,7 +1304,7 @@
   "slug": "mermaid-beach-house-collection-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
   "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
@@ -1294,8 +1316,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2802%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 679
+  "width": "1200",
+  "height": "679"
  },
  {
   "entry_id": "h001745",
